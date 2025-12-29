@@ -1,0 +1,66 @@
+name: reflection_alarm
+description: One-Minute Reflection Alarm - Daily reflection app with MongoDB backend
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.1
+
+  # HTTP & API
+  http: ^1.1.0
+  dio: ^5.4.0
+
+  # Local Storage (Offline)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.1
+
+  # Authentication
+  google_sign_in: ^6.1.6
+
+  # Voice Recording
+  record: ^5.0.4
+  audioplayers: ^5.2.1
+  permission_handler: ^11.1.0
+
+  # Notifications
+  flutter_local_notifications: ^16.3.0
+  timezone: ^0.9.2
+
+  # UI
+  cupertino_icons: ^1.0.6
+  intl: ^0.19.0
+  flutter_svg: ^2.0.9
+  fl_chart: ^0.65.0
+
+  # PDF Export
+  pdf: ^3.10.7
+  printing: ^5.12.0
+
+  # Utilities
+  uuid: ^4.3.3
+  shared_preferences: ^2.2.2
+  connectivity_plus: ^5.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/prompts.json
+    - assets/images/
+
+
