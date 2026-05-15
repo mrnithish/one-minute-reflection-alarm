@@ -2,6 +2,7 @@
 
 A daily reflection app that lets users reflect on life in one minute, store entries in MongoDB, and get insightful trends over time.
 
+
 ## Features
 
 - **Daily Reflection Prompts**: Personalized prompts based on past responses
